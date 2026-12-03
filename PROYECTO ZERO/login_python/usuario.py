@@ -2,8 +2,8 @@
 
 class Usuario:
     def __init__(self, correo: str, contrasenia: str) -> None:
-        self.__correo: str = correo
-        self.__contrasenia: str = contrasenia
+        self.correo: str = correo
+        self.contrasenia: str = contrasenia
 
     @property
     def correo(self):
@@ -40,5 +40,5 @@ class Usuario:
 
     def __str__(self):
         """Retorna la representacion de la credencial y las oculta"""
-        return f'Usuario: {self.__correo} | Contraseña: {'*' * len(self.__contrasenia)}'
+        return f"Usuario: {self.__correo} | Contraseña: {'*' * len(self.__contrasenia)}"
 
