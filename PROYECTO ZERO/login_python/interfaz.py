@@ -1,6 +1,5 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-
 from usuario import Usuario
 
 
@@ -70,6 +69,7 @@ class VentanaLogin:
             messagebox.showinfo("Datos capturados", f"Ingresó:\n{usuario}")
         except ValueError as error:
             messagebox.showerror("Error de validación", str(error))
+
 
 
 if __name__ == "__main__":
