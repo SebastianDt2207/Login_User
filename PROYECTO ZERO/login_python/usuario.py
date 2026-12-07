@@ -31,10 +31,7 @@ class Usuario:
     def contrasenia(self, nueva_contrasenia: str) -> None:
         if not isinstance(nueva_contrasenia, str) or not nueva_contrasenia.strip():
             raise ValueError("La contraseña no puede estar vacía.")
-
-        if len(nueva_contrasenia) < 8:
-            raise ValueError("La contraseña debe tener al menos 8 caracteres.")
-
+        
         self.__contrasenia: str = nueva_contrasenia
 
 
