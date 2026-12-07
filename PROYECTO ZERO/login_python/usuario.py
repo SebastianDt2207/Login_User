@@ -40,5 +40,5 @@ class Usuario:
 
     def __str__(self):
         """Retorna la representacion de la credencial y las oculta"""
-        return f"Usuario: {self.__correo} | Contraseña: {'*' * len(self.__contrasenia)}"
+        return f"Usuario correcto: {self.__correo}"
 
